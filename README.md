@@ -1,1 +1,3 @@
 # veterinaria
+Começando a escrever o ReadME do Veterinário
+Projeto Solo, criando o repositório...
